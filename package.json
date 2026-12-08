@@ -53,5 +53,8 @@
         "lint": "eslint packages/",
         "lint:fix": "eslint packages/ --fix",
         "prepare": "husky"
+    },
+    "overrides": {
+        "minimatch": "11.0.10"
     }
 }
